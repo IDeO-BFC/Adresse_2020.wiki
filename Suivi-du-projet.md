@@ -48,7 +48,7 @@ Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)
 créer des graphes pour région, département, ecpi, communes  
 creer une couche d'analyse  
 valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)  
-Une carte en points est présente
+[Une carte en points en présente (A4)](https://github.com/IDeO-BFC/Adresse_2020/blob/master/A4%20paysage.jpg)
 
 - [X] Publié à la libre réutilisation (github, licence MIT)
 - [ ] en cours de consolidation  
