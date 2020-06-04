@@ -40,7 +40,7 @@ Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale es
 ***
 
 # Analyses
-### - [X] Méthode Analyse BAN
+### Méthode Analyse BAN
 Script d’analyse R  
 **Reproductible semi-automatiquement**  
 Basé sur des données ouvertes Base Adresse Nationales pour les huits départements  
@@ -54,8 +54,8 @@ valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/
 - [ ] en cours de consolidation  
 
 
-### - [ ] Méthode Géosiren
-
+###  Méthode Géosiren
+- [ ] méthode pas encore définie
   
 
 ***
