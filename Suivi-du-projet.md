@@ -8,7 +8,7 @@
 BAN : Base Adresse Nationale, plusieurs producteurs  
 Une adresse, plusieurs positions.
 
-BAL : pas de type de localisation.
+BAL : pas d'attribut de type de localisation.
 
 ## Analyses
 - [x] Méthode Analyse BAN
