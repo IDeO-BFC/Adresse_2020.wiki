@@ -8,10 +8,10 @@
 
 # Les bases de données
 ## BAN : Base Adresse Nationale, plusieurs producteurs  
-Une adresse, plusieurs positions.
+Une adresse, plusieurs positions. Une adresse, plusieurs lignes.
 
 ## BAL : Base Adresse locale
-
+BAL : pas d'attribut de type de localisation. Unicité une adresse, une ligne.
 
 ***
 
@@ -22,7 +22,7 @@ Une adresse, plusieurs positions.
 > * ergonomie pour la création de voie, et d'adresses
 > * publication authentifiée France Connect simplifiée
 
-### Inconvenient (à détailler, consolider)
+### Inconvénient (à détailler, consolider)
 > * Approche "distruptive", l'outil est très bien pour des technophiles.... mais pas pour tous.
 > * Gestion de fichier par la commune à faire.
 
@@ -31,11 +31,10 @@ Une adresse, plusieurs positions.
 > * Outil expert, gestion de projet d'adressage sous forme de cartes
 > * publication authentifiée France Connect simplifiée
 
-### Inconvenient (à détailler, consolider)
-* Outil expert (à maitriser)
-* Formation nécessaire
+### Inconvénient (à détailler, consolider)
+> * Outil expert (à maitriser)
+> * Formation nécessaire
 
-BAL : pas d'attribut de type de localisation.
 
 ## Analyses
 - [x] Méthode Analyse BAN
