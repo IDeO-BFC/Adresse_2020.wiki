@@ -42,12 +42,13 @@ Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale es
 # Analyses
 ### Méthode Analyse BAN
 Script d’analyse R  
-**Reproductible semi-automatiquement**
-Basé sur des données ouvertes Base Adresse Nationales pour les huits départements 
-Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)
-créer des graphes pour région, département, ecpi, communes
-creer une couche d'analyse
-valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)
+**Reproductible semi-automatiquement**  
+Basé sur des données ouvertes Base Adresse Nationales pour les huits départements  
+Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)  
+créer des graphes pour région, département, ecpi, communes  
+creer une couche d'analyse  
+valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)  
+Une carte en points est présente
 
 - [X] Publié à la libre réutilisation (github, licence MIT)
 - [ ] en cours de consolidation  
