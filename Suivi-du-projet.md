@@ -41,12 +41,13 @@ Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale es
 
 # Analyses
 ### Méthode Analyse BAN
-Script d’analyse R
-Basé sur des données ouvertes
+Script d’analyse R  
+**Reproductible semi-automatiquement**
+Basé sur des données ouvertes Base Adresse Nationales pour les huits départements 
 Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)
-Reproductible semi-automatiquement
-Publié à la libre réutilisation (github)
 
+- [X] Publié à la libre réutilisation (github, licence MIT)
+- [ ] en cours de consolidation
 
 - [ ] Méthode Géosiren
 Reste à faire
