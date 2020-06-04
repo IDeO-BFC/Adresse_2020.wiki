@@ -4,27 +4,32 @@
 - [ ] Page Actualité : page décrivant les enjeux de l’adresse et résumé des actions au national et description du processus d’alimentation de la BAN
 - [ ] MOOC Adresse (reste semaine 3,4)
 
+***
+
 # Les bases de données
 ## BAN : Base Adresse Nationale, plusieurs producteurs  
 Une adresse, plusieurs positions.
 
 ## BAL : Base Adresse locale
 
+
+***
+
 # Les outils
 ## Outil Etalab : 
 ### Avantages
-* gestion de la Base Adresse Locale en autonomie
-* ergonomie pour la création de voie, et d'adresses
-* publication authentifiée France Connect simplifiée
+> * gestion de la Base Adresse Locale en autonomie
+> * ergonomie pour la création de voie, et d'adresses
+> * publication authentifiée France Connect simplifiée
 
 ### Inconvenient (à détailler, consolider)
-* Approche "distruptive", l'outil est très bien pour des technophiles.... mais pas pour tous.
-* Gestion de fichier par la commune à faire.
+> * Approche "distruptive", l'outil est très bien pour des technophiles.... mais pas pour tous.
+> * Gestion de fichier par la commune à faire.
 
-Guichet IGN
+## Guichet IGN :
 ### Avantages
-* Outil expert, gestion de projet d'adressage sous forme de cartes
-* publication authentifiée France Connect simplifiée
+> * Outil expert, gestion de projet d'adressage sous forme de cartes
+> * publication authentifiée France Connect simplifiée
 
 ### Inconvenient (à détailler, consolider)
 * Outil expert (à maitriser)
