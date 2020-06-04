@@ -1,4 +1,4 @@
-# Page de suivi du projet :
+
 
 # Aculturation
 - [ ] Page Actualité : page décrivant les enjeux de l’adresse et résumé des actions au national et description du processus d’alimentation de la BAN
