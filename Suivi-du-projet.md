@@ -37,10 +37,19 @@ Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale es
 > * Formation nécessaire
 
 
-## Analyses
-- [x] Méthode Analyse BAN
-- [ ] Méthode Géosiren
+***
 
+# Analyses
+### Méthode Analyse BAN
+Script d’analyse R
+Basé sur des données ouvertes
+Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)
+Reproductible semi-automatiquement
+Publié à la libre réutilisation (github)
+
+
+- [ ] Méthode Géosiren
+Reste à faire
 - [ ] Documents de partenariat avec les relais locaux, acteurs.
 - [X] Cartes interactives sur la précision de l’adresse (avec mise à jour périodique)
 - [ ] Retour sur l’expérimentation dans les territoires peu avancés
