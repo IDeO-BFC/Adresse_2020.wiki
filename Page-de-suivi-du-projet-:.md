@@ -16,7 +16,7 @@ BAL : pas d'attribut de type de localisation. Unicité une adresse, une ligne.
 ***
 
 # Les outils
-Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale est similaire.
+Revue simpliste des deux outils. La remontée dans la Base Adresse Nationale est similaire.
 ## Outil Etalab : 
 ### Avantages
 > * gestion de la Base Adresse Locale en autonomie
@@ -47,7 +47,8 @@ Basé sur des données ouvertes Base Adresse Nationales pour les huits départem
 Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)  
 créer des graphes pour région, département, ecpi, communes  
 creer une couche d'analyse  
-valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)  
+valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)
+> méthode de description sur le pourcentage du nombre d'adresse localisé à l'entrée du batiment / nombre totale d'adresse de la commune.  
 [Une carte en points en présente (A4)](https://github.com/IDeO-BFC/Adresse_2020/blob/master/A4%20paysage.jpg)
 
 - [X] Publié à la libre réutilisation (github, licence MIT)
