@@ -45,12 +45,21 @@ Script d’analyse R
 **Reproductible semi-automatiquement**
 Basé sur des données ouvertes Base Adresse Nationales pour les huits départements 
 Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)
+créer des graphes pour région, département, ecpi, communes
+creer une couche d'analyse
+valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)
 
 - [X] Publié à la libre réutilisation (github, licence MIT)
-- [ ] en cours de consolidation
+- [ ] en cours de consolidation  
+
 
 - [ ] Méthode Géosiren
+
+  
+
+***
+
 Reste à faire
 - [ ] Documents de partenariat avec les relais locaux, acteurs.
-- [X] Cartes interactives sur la précision de l’adresse (avec mise à jour périodique)
+
 - [ ] Retour sur l’expérimentation dans les territoires peu avancés
