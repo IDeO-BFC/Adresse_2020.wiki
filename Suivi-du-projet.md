@@ -16,6 +16,7 @@ BAL : pas d'attribut de type de localisation. Unicité une adresse, une ligne.
 ***
 
 # Les outils
+Revue simpliste des deux outils. La rémontée dans la Base Adresse Nationale est similaire.
 ## Outil Etalab : 
 ### Avantages
 > * gestion de la Base Adresse Locale en autonomie
