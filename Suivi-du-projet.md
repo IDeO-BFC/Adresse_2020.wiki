@@ -11,8 +11,8 @@ Une adresse, plusieurs positions.
 ## BAL : Base Adresse locale
 
 # Les outils
-Outil Etalab : 
-### Avantages
+**### Outil Etalab **: 
+****### Avantages****
 * gestion de la Base Adresse Locale en autonomie
 * ergonomie pour la création de voie, et d'adresses
 * publication authentifiée France Connect simplifiée
