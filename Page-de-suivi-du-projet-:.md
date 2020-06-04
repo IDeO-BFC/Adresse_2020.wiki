@@ -1,4 +1,4 @@
-
+Cette page présente la structure des actions pour le projet Adresse 2020.
 
 # Aculturation
 - [ ] Page Actualité : page décrivant les enjeux de l’adresse et résumé des actions au national et description du processus d’alimentation de la BAN
