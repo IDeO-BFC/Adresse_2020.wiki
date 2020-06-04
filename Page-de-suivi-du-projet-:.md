@@ -45,7 +45,7 @@ Script d’analyse R
 **Reproductible semi-automatiquement**  
 Basé sur des données ouvertes Base Adresse Nationales pour les huits départements  
 Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)  
-créer des graphes pour région, département, ecpi, communes  
+créer des graphes pour [région et département](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page1.png) , [epci](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page3_epci.png), [commune](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page2_commune.png)
 creer une couche d'analyse  
 valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)
 > méthode de description sur le pourcentage du nombre d'adresse localisé à l'entrée du batiment / nombre totale d'adresse de la commune.  
