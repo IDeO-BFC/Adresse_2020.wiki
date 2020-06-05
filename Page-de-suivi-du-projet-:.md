@@ -45,7 +45,12 @@ Script d’analyse R
 **Reproductible semi-automatiquement**  
 Basé sur des données ouvertes Base Adresse Nationales pour les huits départements  
 Basé sur des logiciels libres (R, PostgreSQL, Postgis, Qgis)  
-créer des graphes pour [région et département](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page1.png) , [epci](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page3_epci.png), [commune](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page2_commune.png)
+Méthodes du script : 
+1. télécharger les données ouvertes BAN des 8 départements
+2. Compiler un gros tableau
+3. Dédoublonne, filtre pour ne garder la meilleure position par adresse
+4. Créer des calcules tables intermédiaires (table région, table départements, table epci)
+5. Créer des graphes pour [région et département](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page1.png) , [epci](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page3_epci.png), [commune](https://github.com/IDeO-BFC/Adresse_2020/blob/master/page2_commune.png)
 creer une couche d'analyse  
 valorisée dans une [Carte interactive du portail](https://cartes.ternum-bfc.fr/?config=apps/gip-territoires-numeriques-bfc/adresses-qualite-et-typage.xml#)
 > méthode : pourcentage nombre d'adresses localisées à l'entrée du batiment / nombre totale d'adresse de la commune.  
